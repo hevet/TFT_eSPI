@@ -5,13 +5,15 @@
 
 //#define TFT_INVERSION_OFF
 
-#define TFT_MISO 19 // (leave TFT SDO disconnected if other SPI devices share MISO)
-#define TFT_MOSI 23
-#define TFT_SCLK 18
-#define TFT_CS    15  // Chip select control pin
-#define TFT_DC    2  // Data Command control pin
-#define TFT_RST   4  // Reset pin (could connect to RST pin)
+#define TFT_MISO 2 // (leave TFT SDO disconnected if other SPI devices share MISO)
+#define TFT_MOSI 18
+#define TFT_SCLK 17
+#define TFT_CS    8  // Chip select control pin
+#define TFT_DC   12  // Data Command control pin
+#define TFT_RST  -1  // Reset pin (could connect to RST pin)
+#define TFT_BL   10  // Backlight pin
 
+#define USE_HSPI_PORT
 
 #define LOAD_GLCD   // Font 1. Original Adafruit 8 pixel font needs ~1820 bytes in FLASH
 #define LOAD_FONT2  // Font 2. Small 16 pixel high font, needs ~3534 bytes in FLASH, 96 characters
@@ -21,15 +23,15 @@
 #define LOAD_FONT8  // Font 8. Large 75 pixel font needs ~3256 bytes in FLASH, only characters 1234567890:-.
 #define LOAD_GFXFF  // FreeFonts. Include access to the 48 Adafruit_GFX free fonts FF1 to FF48 and custom fonts
 
-#define SMOOTH_FONT
+//#define SMOOTH_FONT
 
 
 // #define SPI_FREQUENCY  20000000
-#define SPI_FREQUENCY  27000000
-// #define SPI_FREQUENCY  40000000
+// #define SPI_FREQUENCY  27000000
+#define SPI_FREQUENCY  40000000
 // #define SPI_FREQUENCY  80000000
 
 // Optional reduced SPI frequency for reading TFT
-#define SPI_READ_FREQUENCY  16000000
+#define SPI_READ_FREQUENCY  20000000
 
-#define SPI_TOUCH_FREQUENCY  2500000
+// #define SPI_TOUCH_FREQUENCY  2500000
